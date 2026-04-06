@@ -1,0 +1,395 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial,  sans-serif;
+    direction: rtl;
+}
+.main-header-wrapper {
+    padding: 0 180px;
+    background-color: #fff;
+    
+  position: fixed;
+  top: 0;
+  right: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+    
+.main-header {
+  background-color: #fff;
+  border: 4px solid #f7a9c6;
+  padding: 8px 15px;
+  margin-top: 30px;
+  padding-bottom: 120px;
+  direction: rtl;
+  overflow: hidden;
+  align-items: center;
+  height: 120px;
+  
+   
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo img {
+   height: 120px;
+   width: auto;
+   display: block;
+   margin-right: 80px;
+   
+}
+
+.nav-menu ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu ul li a:hover {
+  color: #d94d29;
+}
+
+.active-link {
+    color: #f7a9c6 !important;
+}
+
+.donate-button {
+  background-color: #ff69b4;
+  border: 2px solid #f7a9c6;
+  border-radius: 30px;
+  padding: 15px 40px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 40px;
+}
+
+
+
+
+body {
+  font-family: 'Cairo', sans-serif;
+  background-color: #fff7fa;
+  margin: 0;
+  padding: 0;
+  direction: rtl;
+}
+
+.team-section {
+  padding: 60px 20px;
+  background-color: #ffffff;
+  text-align: center;
+  padding-top: 250px;
+}
+.icon-person {
+  color: #b50072;
+  font-size: 28px;
+  margin-bottom: 6px;
+}
+
+.team-title {
+  font-size: 36px;
+  margin-bottom: 40px;
+  color: #b50072;
+  font-weight: bold;
+  margin-bottom: 80px;
+}
+
+.team-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+  gap: 30px;
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+.team-member {
+  background-color: #fff0f6;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(181, 0, 114, 0.1);
+  padding: 20px;
+  transition: transform 0.3s ease;
+}
+
+.team-member:hover {
+  transform: translateY(-5px);
+}
+
+.team-member img {
+  width: 120px;
+  height: 120px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 15px;
+  border: 3px solid #f9c7dc;
+}
+
+.team-member h3 {
+  margin: 10px 0 5px;
+  color: #7d004c;
+  font-size: 20px;
+}
+
+.team-member p {
+  margin: 0;
+  color: #a64d79;
+  font-size: 14px;
+}
+
+
+
+
+
+
+
+.stories-section {
+  background-color: #fce8f0;
+  padding: 40px 20px;
+  max-width: 800px;
+  height: 500px;
+  margin: 60px auto 0 auto;
+  border-radius: 12px;
+  font-family: 'Cairo', sans-serif;
+  color: #8a2a5e;
+  text-align: center;
+  
+
+}
+.title {
+  text-align: center;
+  font-size: 32px;
+  color: #8a2a5e;
+  font-family: 'Cairo', sans-serif;
+  margin-bottom: 15px; /* مسافة بين العنوان والمربع */
+  margin-top: 40px;
+}
+
+.stories-section h2 {
+  font-size: 32px;
+  margin-bottom: 30px;
+  font-weight: bold;
+}
+
+.story {
+  background-color: #fff0f6;
+  padding: 20px 25px;
+  margin-bottom: 20px;
+  border-radius: 12px;
+  box-shadow: 0 4px 8px rgba(181, 0, 114, 0.1);
+  font-style: normal;
+  font-size: 18px;
+  position: relative;
+}
+
+.story span {
+  display: block;
+  margin-top: 12px;
+  font-weight: bold;
+  color: #b50072;
+}
+
+.stories-section h3 {
+  margin-top: 40px;
+  margin-bottom: 20px;
+  font-weight: bold;
+  font-size: 24px;
+  color: #7d004c;
+}
+
+.contact-numbers {
+  list-style: none;
+  padding: 0;
+  font-size: 18px;
+}
+
+.contact-numbers li {
+  margin-bottom: 12px;
+  font-weight: 600;
+}
+
+
+
+.main-footer {
+  background-color: #f5f5f5; /* خلفية سكني فاتح */
+  color: #333;
+  padding: 40px 20px 20px;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+}
+
+/* الحاوية الرئيسية داخل الفوتر */
+.footer-container {
+  display: flex;
+ /* flex-wrap: wrap;*/
+  justify-content: space-between;
+  gap: 5px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* الأعمدة */
+.footer-column {
+  flex: 0 0 180px;
+  min-width: 180px;
+}
+
+/* عمود اللوجو */
+.logo-column {
+  flex: 2 1 300px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* صورة اللوجو */
+.footer-logo {
+  width: 150px;
+  margin-bottom: 5px; /* تقليل المسافة تحت اللوجو */
+}
+
+/* عنوان الجمعية */
+.footer-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #d63384; /* اللون الزهري */
+  transform: translateX(10px);
+}
+
+/* وصف الجمعية */
+.footer-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+   transform: translateX(10px);
+}
+
+/* العناوين داخل الأعمدة */
+.footer-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #d63384; /* الزهري */
+  margin-bottom: 15px;
+  cursor: default;
+}
+
+/* القوائم */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #d63384;
+}
+
+/* عمود الأرشيف بدون محتوى لكن نفس الستايل */
+.footer-column:last-child {
+  flex-basis: 100px;
+}
+
+/* أسفل الفوتر: الأيقونات وحقوق النشر */
+.footer-bottom {
+  border-top: 1px solid #ccc;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* أيقونات التواصل */
+.malak-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.malak-icons a {
+  color: #333;
+  font-size: 20px;
+  transition: color 0.3s ease;
+  transform: 16px;
+  color: #fff; /* لون الأيقونات */
+  transition: color 0.3s;
+  background-color: #ff69b4;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+  /* transform: translateX(150px);*/
+
+}
+
+.malak-icons a:hover {
+  color: #d63384;
+}
+
+/* حقوق النشر */
+.rights {
+  font-size: 14px;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-column {
+    max-width: 100%;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    gap: 10px;
+  }
+
+  .social-icons a {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
+

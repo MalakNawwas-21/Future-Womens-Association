@@ -1,0 +1,466 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    font-family: Arial,  sans-serif;
+    direction: rtl;
+}
+.main-header-wrapper {
+    padding: 0 180px; 
+    background-color: #fff;
+  position: fixed;
+  top: 0;
+    right: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1000;
+}
+
+.main-header {
+  background-color: #fff;
+  border: 4px solid #f7a9c6;
+  padding: 8px 15px;
+  margin-top: 30px;
+  padding-bottom: 120px;
+  direction: rtl;
+  overflow: hidden;
+  align-items: center;
+  height: 120px;
+  
+   
+}
+
+.header-container {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+}
+
+.logo img {
+   height: 120px;
+   width: auto;
+   display: block;
+   margin-right: 80px;
+   
+}
+
+.nav-menu ul {
+  display: flex;
+  gap: 20px;
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-menu ul li a {
+  text-decoration: none;
+  color: #333;
+  font-weight: bold;
+  font-size: 16px;
+  transition: color 0.3s ease;
+}
+
+.nav-menu ul li a:hover {
+  color: #d94d29;
+}
+
+.active-link {
+    color: #f7a9c6 !important;
+}
+
+.donate-button {
+  background-color: #ff69b4;
+  border: 2px solid #f7a9c6;
+  border-radius: 30px;
+  padding: 15px 40px;
+  font-size: 14px;
+  color: #fff;
+  font-weight: bold;
+  cursor: pointer;
+  margin-left: 40px;
+}
+
+@import url('https://fonts.googleapis.com/css2?family=Tajawal:wght@400;700&display=swap');
+
+.form-container {
+  max-width: 1000px;
+  margin: auto;
+  background-color: #fff;
+  padding: 30px;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(214, 51, 132, 0.2);
+  margin-top: 250px;
+}
+
+h1 {
+  text-align: right;
+  color: #d63384;
+  margin-bottom: 30px;
+  font-size: 28px;
+  font-weight: 700;
+  transform: translateX(-350px);
+}
+
+.row {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  margin-bottom: 25px;
+}
+
+.row:first-of-type .form-group {
+  flex: 1 1 23%; /* 4 حقول */
+}
+
+.row:nth-of-type(2) .form-group {
+  flex: 1 1 30%; /* 3 حقول */
+}
+
+.form-group {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 6px;
+  color: #444;
+  font-size: 15px;
+}
+
+input {
+  padding: 6px 10px;
+  border: 2px solid #d63384;
+  border-radius: 8px;
+  font-size: 16px;
+  box-shadow: 0 2px 5px rgba(0, 0, 0, 0.05);
+  transition: border-color 0.3s ease;
+  width: 80%;
+}
+
+input:focus {
+  border-color: #d63384;
+  outline: none;
+}
+
+.submit-btn {
+  display: block;
+  width: 200px;
+  padding: 12px;
+  margin: 30px auto 0;
+  background-color: transparent;
+  color: #d63384;
+  border: 2px solid #d63384;
+  border-radius: 30px;
+  font-size: 18px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #d63384;
+  color: #fff;
+} 
+
+.membership-fee {
+  margin-top: 40px;
+  text-align: right;
+}
+
+.membership-fee h2 {
+  font-size: 20px;
+  color: #d63384;
+  margin-bottom: 15px;
+}
+
+/* تصميم الخيار */
+.custom-radio {
+  display: flex;
+  align-items: center;
+  margin-bottom: 10px;
+  font-size: 16px;
+  cursor: pointer;
+  position: relative;
+  padding-right: 30px;
+  color: #444;
+}
+
+/* إخفاء الزر الأصلي */
+.custom-radio input[type="radio"] {
+  display: none;
+}
+
+/* دائرة مخصصة */
+.custom-radio .radio-btn {
+  position: absolute;
+  right: 0;
+  top: 3px;
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+/* عند التحديد */
+.custom-radio input[type="radio"]:checked + .radio-btn {
+  background-color: #d63384;
+  border-color: #d63384;
+}
+
+/* كتلة الاستبيان */
+.survey-block {
+  margin-top: 30px;
+  padding: 16px;
+  background-color: #fff;
+  border-radius: 16px;
+  box-shadow: 0 4px 10px rgba(214, 51, 132, 0.1);
+  text-align: right;
+   
+  margin-left: 0;
+}
+
+/* عنوان الاستبيان */
+.survey-block h2 {
+  font-size: 22px;
+  color: #d63384;
+  margin-bottom: 15px;
+  transform: translateX(-680px);
+}
+
+/* نص السؤال */
+.question-text {
+  font-size: 16px;
+  font-weight: bold;
+  margin-bottom: 15px;
+  color: #333;
+  transform: translateX(-220px);
+}
+
+/* خيارات الراديو */
+.custom-radio {
+  display: flex;
+  align-items: center;
+  position: relative;
+  padding-right: 30px;
+  font-size: 16px;
+  margin-bottom: 12px;
+  cursor: pointer;
+  color: #444;
+  transform: translateX(-220px);
+}
+
+/* إخفاء الراديو الأصلي */
+.custom-radio input[type="radio"] {
+  display: none;
+}
+
+/* الدائرة المخصصة */
+.custom-radio .radio-btn {
+  position: absolute;
+  right: 0;
+  top: 3px;
+  height: 18px;
+  width: 18px;
+  background-color: #fff;
+  border: 2px solid #ccc;
+  border-radius: 50%;
+  transition: all 0.3s ease;
+}
+
+/* عند التحديد */
+.custom-radio input[type="radio"]:checked + .radio-btn {
+  background-color: #d63384;
+  border-color: #d63384;
+}
+
+/* زر الإرسال */
+.submit-btn {
+  display: block;
+  width: 180px;
+  padding: 10px;
+  margin-top: 20px;
+  background-color: transparent;
+  color: #d63384;
+  border: 2px solid #d63384;
+  border-radius: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.submit-btn:hover {
+  background-color: #d63384;
+  color: #fff;
+}
+
+.main-footer {
+  background-color: #f5f5f5; /* خلفية سكني فاتح */
+  color: #333;
+  padding: 40px 20px 20px;
+  font-family: 'Cairo', sans-serif;
+  direction: rtl;
+}
+
+/* الحاوية الرئيسية داخل الفوتر */
+.footer-container {
+  display: flex;
+ /* flex-wrap: wrap;*/
+  justify-content: space-between;
+  gap: 5px;
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+/* الأعمدة */
+.footer-column {
+  flex: 0 0 180px;
+  min-width: 180px;
+}
+
+/* عمود اللوجو */
+.logo-column {
+  flex: 2 1 300px;
+  max-width: 300px;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+}
+
+/* صورة اللوجو */
+.footer-logo {
+  width: 150px;
+  margin-bottom: 5px; /* تقليل المسافة تحت اللوجو */
+}
+
+/* عنوان الجمعية */
+.footer-title {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #d63384; /* اللون الزهري */
+  transform: translateX(10px);
+}
+
+/* وصف الجمعية */
+.footer-description {
+  font-size: 14px;
+  line-height: 1.6;
+  color: #555;
+  margin-bottom: 15px;
+   transform: translateX(10px);
+}
+
+/* العناوين داخل الأعمدة */
+.footer-heading {
+  font-size: 18px;
+  font-weight: bold;
+  color: #d63384; /* الزهري */
+  margin-bottom: 15px;
+  cursor: default;
+}
+
+/* القوائم */
+.footer-column ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.footer-column ul li {
+  margin-bottom: 10px;
+}
+
+.footer-column ul li a {
+  color: #333;
+  text-decoration: none;
+  font-size: 14px;
+  transition: color 0.3s ease;
+}
+
+.footer-column ul li a:hover {
+  color: #d63384;
+}
+
+/* عمود الأرشيف بدون محتوى لكن نفس الستايل */
+.footer-column:last-child {
+  flex-basis: 100px;
+}
+
+/* أسفل الفوتر: الأيقونات وحقوق النشر */
+.footer-bottom {
+  border-top: 1px solid #ccc;
+  margin-top: 30px;
+  padding-top: 15px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+}
+
+/* أيقونات التواصل */
+.malak-icons {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.malak-icons a {
+  color: #333;
+  font-size: 20px;
+  transition: color 0.3s ease;
+  transform: 16px;
+  color: #fff; /* لون الأيقونات */
+  transition: color 0.3s;
+  background-color: #ff69b4;
+  text-decoration: none;
+  padding: 10px;
+  border-radius: 50%;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 30px;
+  height: 30px;
+/*transform: translateX(150px);*/
+
+}
+
+.malak-icons a:hover {
+  color: #d63384;
+}
+
+/* حقوق النشر */
+.rights {
+  font-size: 14px;
+  color: #777;
+  margin-top: 10px;
+}
+
+/* استجابة الشاشات الصغيرة */
+@media (max-width: 768px) {
+  .footer-container {
+    flex-direction: column;
+    align-items: center;
+  }
+
+  .footer-column {
+    max-width: 100%;
+    margin-bottom: 25px;
+    text-align: center;
+  }
+
+  .footer-bottom {
+    gap: 10px;
+  }
+
+  .social-icons a {
+    margin-left: 10px;
+    margin-right: 10px;
+  }
+}
